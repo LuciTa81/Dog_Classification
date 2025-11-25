@@ -101,8 +101,8 @@ The final Top-3 Test Accuracy and Test Loss for the best-performing models:
 
 | Model | Test Accuracy | Test Loss |
 | :--- | :--- | :--- |
-| **GoogLeNet** | **xx.x%** | **x.xxxx** |
-| **Xception** | **xx.x%** | **x.xxxx** |
+| **GoogLeNet** | **84.53%** | **1.3581** |
+| **Xception** | **89.77%** | **1.1700** |
 | **EfficientNet-B7** | **91.23%** | **0.3890** |
 
 *(Note: Other backbones like VGG16 and ResNet50 achieved lower accuracy under the same constraints.)*
